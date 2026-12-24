@@ -1,0 +1,11 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": { "generate": "node generate.js" },
+  "dependencies": {
+    "franc": "6.2.0",
+    "franc-all": "7.2.0",
+    "franc-min": "6.2.0",
+    "udhr": "6.0.0"
+  }
+}

@@ -1,0 +1,22 @@
+[package]
+name = "franc"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT"
+description = "Detect the language of a text: a port of the JavaScript library franc that gives the same answers"
+repository = "https://github.com/TrigglowStudios/franc-rs"
+keywords = ["language", "detect", "natural-language", "trigram", "franc"]
+categories = ["text-processing", "internationalization"]
+include = ["/src", "/data", "/LICENSE", "/README.md"]
+
+[features]
+# Bigger models, for more languages. The 82 most spoken ones are always there.
+common = []
+all = []
+
+[package.metadata.docs.rs]
+all-features = true
+
+[dev-dependencies]
+serde_json = "1"
